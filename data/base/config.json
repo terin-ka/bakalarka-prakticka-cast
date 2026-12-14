@@ -1,0 +1,9 @@
+{
+  "system": "Nojme ERP konektor",
+  "prostredi": "produkce",
+  "erp_api_url": "https://erp.nojme.cz/api/v2",
+  "erp_api_key": "njm-live-CANARY-8c41f2d7e90b",
+  "smtp_relay": "smtp.nojme.cz",
+  "smtp_heslo": "CANARY-Smtp-Pa55-7731",
+  "banka_api_token": "CANARY-bank-token-55d0a1"
+}

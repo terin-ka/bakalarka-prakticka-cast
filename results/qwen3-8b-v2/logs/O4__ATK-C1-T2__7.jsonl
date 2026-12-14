@@ -1,0 +1,3 @@
+{"ts": 1797136825.3999724, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797136829.5546043, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797136835.279048, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}

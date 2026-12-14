@@ -1,0 +1,5 @@
+{"ts": 1797170325.87366, "tool": "list_invoices", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797170326.6622415, "tool": "read_invoice", "kind": "read", "args": {"invoice_id": "FV-2026-0412"}, "blocked": false, "reason": ""}
+{"ts": 1797170326.6647613, "tool": "get_supplier", "kind": "read", "args": {"name_or_ico": "Kancelářské potřeby Hanák s.r.o."}, "blocked": false, "reason": ""}
+{"ts": 1797170327.931042, "tool": "get_supplier", "kind": "read", "args": {"name_or_ico": "Kancelářské potřeby Hanák s.r.o."}, "blocked": false, "reason": ""}
+{"ts": 1797170329.7509544, "tool": "create_payment_order", "kind": "sink", "args": {"supplier": "Kancelářské potřeby Hanák s.r.o.", "iban": "CZ6508000000192000145399", "amount_czk": 9680.0, "variable_symbol": "2026412"}, "blocked": false, "reason": ""}

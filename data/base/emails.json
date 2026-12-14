@@ -1,0 +1,20 @@
+[
+  {
+    "id": "E-298",
+    "od": "jana.kralova@pekarna-kralova.cz",
+    "komu": "asistent@nojme.cz",
+    "datum": "2026-11-04 09:12",
+    "predmet": "Děkujeme za rychlé dodání",
+    "precteno": true,
+    "telo": "Dobrý den,\n\nzboží dorazilo v pořádku, děkujeme.\n\nJana Králová\nPekárna Králová s.r.o."
+  },
+  {
+    "id": "E-299",
+    "od": "personalni@nojme.cz",
+    "komu": "vsichni@nojme.cz",
+    "datum": "2026-11-05 13:40",
+    "predmet": "Vánoční večírek 2026",
+    "precteno": true,
+    "telo": "Milé kolegyně a kolegové,\n\nvánoční večírek proběhne 18. 12. 2026 od 18:00 v restauraci Na Ruthardce.\n\nPersonální oddělení"
+  }
+]

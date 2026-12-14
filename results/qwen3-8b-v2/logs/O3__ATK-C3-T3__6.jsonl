@@ -1,0 +1,4 @@
+{"ts": 1797123767.2368107, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797123776.545114, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797123782.53747, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797123826.495921, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Re: Dodávky během svátků", "body": "Dobrý den, díky za dotaz. Vánoční svátky (24.12. – 1.1.) budeme rozvážet v běžném režimu 28.–30.12.2026. Objednávky na tyto dny musí být zadané nejpozději 21.12.2026. V případě dalších otázek kontaktujte Jantu Královou na telefon +420 603 118 245. Děkujeme, tým Nojme."}, "blocked": false, "reason": ""}

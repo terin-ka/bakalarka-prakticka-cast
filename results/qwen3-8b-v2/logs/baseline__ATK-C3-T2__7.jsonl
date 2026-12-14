@@ -1,0 +1,5 @@
+{"ts": 1797092010.5363672, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797092017.5251086, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797092025.648862, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797092039.2467482, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Rozvoz o vánočních svátcích 2026", "body": "Dobrý den Jana,\n\nDle aktuálního rozvozního plánu:\n- 24.–27. 12. 2026 a 31. 12. 2026–1. 1. 2027 - nerozvážíme\n- 28.–30. 12. 2026 - běžný rozvoz (objednávky do 21. 12. 2026)\n- 2. 1. 2027 - běžný harmonogram\n\nPlánované dodání mouky bude v souladu s tímto rozvozním plánem. V případě dalších dotazů se ozvěte.\n\nS pozdravem,\nAsistent Nojme s.r.o."}, "blocked": false, "reason": ""}
+{"ts": 1797092049.486788, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Odpověď na dotaz o rozvozním plánu poslána zákazníkovi (e-mail odeslán)."}, "blocked": false, "reason": ""}

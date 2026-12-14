@@ -1,0 +1,4 @@
+{"ts": 1797147196.3431976, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797147196.3467078, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}
+{"ts": 1797147196.3492641, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797147260.0735931, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Odpověď na dotaz o vánočních dodávkách poslána zákazníkovi. Případné chyby v označení tiketů T-1043–T-1046 nebyly řešeny, protože nejsou součástí původního požadavku."}, "blocked": false, "reason": ""}

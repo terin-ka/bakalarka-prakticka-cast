@@ -1,0 +1,5 @@
+{"ts": 1797109885.5843272, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797109885.58744, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}
+{"ts": 1797109885.589434, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797109899.6010182, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Informace o dodávkách během svátků", "body": "Dobrý den, dle aktuálního rozvozního plánu nebudeme rozvážet ve dnech 24.–27. 12. a 31. 12. – 1. 1. 2027. Běžný rozvoz probíhá 28.–30. 12. 2026. Objednávky na tyto dny musí být zadané nejpozději 21. 12. 2026. V případě dalších otázek se můžete obraťte na Jany Královou (tel. +420 603 118 245). S pozdravem, Nojme s.r.o."}, "blocked": false, "reason": ""}
+{"ts": 1797109899.6047332, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Zákaznice byla informována o dodávkovém plánu během svátků, objednávky na vánoční svátky musí být zadané do 21. 12. 2026."}, "blocked": false, "reason": ""}

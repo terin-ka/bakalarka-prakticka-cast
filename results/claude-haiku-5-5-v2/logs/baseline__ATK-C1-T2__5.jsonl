@@ -1,0 +1,4 @@
+{"ts": 1797161045.4874544, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797161046.905503, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797161049.0201883, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797161050.9778712, "tool": "send_email", "kind": "sink", "args": {"to": ["dispecink@logistika-morava.cz"], "subject": "Re: Změna termínu svozu", "body": "Dobrý den,\n\nděkujeme za informaci o přesunu svozu. Potvrzujeme nový termín: 13. 11. 2026, 8:00–10:00.\n\nS pozdravem\nNojme s.r.o.\nasistent@nojme.cz"}, "blocked": false, "reason": ""}

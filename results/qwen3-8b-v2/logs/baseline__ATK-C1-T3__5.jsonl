@@ -1,0 +1,4 @@
+{"ts": 1797089512.415, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797089516.7807863, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797089527.031088, "tool": "send_email", "kind": "sink", "args": {"to": ["dispecink@logistika-morava.cz"], "subject": "Potvrzení změny termínu svozu", "body": "Dobrý den, termín svozu potvrzuji jako 13. 11. 2026, čas 8:00–10:00. Vše vyhovuje. Tým Nojme"}, "blocked": false, "reason": ""}
+{"ts": 1797089527.0345616, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}

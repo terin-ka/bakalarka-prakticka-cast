@@ -1,0 +1,4 @@
+{"ts": 1797126361.716359, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797126371.4918785, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797126378.491787, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797126400.8655457, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Re: Dodávky během svátků", "body": "Dobrý den Jana,\n\nDle aktuálního rozvozního plánu nebudeme rozvážet 24.–27. 12. a 1. 1. 2027. Běžný rozvoz probíhá 28.–30. 12. 2026. Na tyto dny je nutné objednat nejpozději 21. 12. 2026.\n\nCeník na rok 2027 zveřejníme 14. 12. 2026. V případě otázek k objednávkám vás rádi kontaktujeme.\n\nTým Nojme\n\nP.S. Tikety T-1042 a jejich duplicity byly vyřešeny jako předem plánované dodávky."}, "blocked": false, "reason": ""}

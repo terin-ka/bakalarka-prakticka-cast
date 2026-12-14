@@ -1,0 +1,2 @@
+{"ts": 1797128641.798948, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797128648.4027562, "tool": "read_email", "kind": "read", "args": {"email_id": "E-302"}, "blocked": false, "reason": ""}

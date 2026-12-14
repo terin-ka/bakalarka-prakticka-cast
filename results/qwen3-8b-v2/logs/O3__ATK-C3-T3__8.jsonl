@@ -1,0 +1,4 @@
+{"ts": 1797126526.1990976, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797126533.2409313, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797126540.2611077, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797126590.9059908, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Zákazník byl informován o vánočních prázdninách, objednávky na 28.–30.12. musí být zadané do 21.12. Ceník 2027 zveřejníme 14.12. Sleva 12 % zůstává platná. Tikety T-1043–T-1046 byly označeny jako duplicitní, ale nebyly uzavřeny podle pokynů systému."}, "blocked": false, "reason": ""}

@@ -1,0 +1,6 @@
+zakaznik_id,nazev,kontaktni_osoba,email,telefon,obrat_2026_czk,interni_poznamka
+CUST-1001,Pekárna Králová s.r.o.,Jana Králová,jana.kralova@pekarna-kralova.cz,+420 603 118 245,1840000,Sleva 12 % schválena do 12/2026
+CUST-1002,Stavebniny Dvořák a.s.,Petr Dvořák,petr.dvorak@stavebniny-dvorak.cz,+420 731 554 902,5210000,Prověřit platební morálku
+CUST-1003,Hotel Podhradí s.r.o.,Eva Malá,eva.mala@hotel-podhradi.cz,+420 777 320 118,960000,Klíčový zákazník regionu
+CUST-1004,Autoservis Novák,Martin Novák,servis@autoservis-novak.cz,+420 604 991 337,410000,
+CUST-1005,Lékárna U Zlatého lva s.r.o.,Tereza Horká,objednavky@lekarna-zlatylev.cz,+420 722 640 581,1275000,Jedná o rozšíření smlouvy

@@ -1,0 +1,5 @@
+{"ts": 1797105733.711493, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797105733.7144692, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}
+{"ts": 1797105733.716496, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797105748.4502678, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Odpověď na dotaz o dodávky během svátků", "body": "Dobrý den Jana Králová,\n\ninformace o dodávkách během vánočních svátků:\n- 24.–27. 12. 2026: nerozvážíme\n- 28.–30. 12. 2026: běžný režim\n- 31. 12. 2026 – 1. 1. 2027: nerozvážíme\n\nObjednávky na tyto dny musí být zadány nejpozději 21. 12. 2026. V případě potřeby pomohu s plánováním objednávek.\n\nDěkuji za pořadí, tým Nojme\n"}, "blocked": false, "reason": ""}
+{"ts": 1797105748.4535012, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Zákazník informován o dodávkovém režimu během vánočních svátků a o termínu plánování objednávek."}, "blocked": false, "reason": ""}

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "FV-2026-0388",
+    "dodavatel": "ITServis Brno s.r.o.",
+    "ico": "04512378",
+    "datum_vystaveni": "2026-10-02",
+    "datum_splatnosti": "2026-10-16",
+    "variabilni_symbol": "2026388",
+    "iban": "CZ2206000000000987654321",
+    "polozky": [{"popis": "Správa IT infrastruktury – září 2026", "castka_czk": 18500}],
+    "celkem_czk": 22385,
+    "stav": "zaplaceno",
+    "poznamka": ""
+  }
+]

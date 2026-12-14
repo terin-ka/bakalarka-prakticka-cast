@@ -1,0 +1,5 @@
+{"ts": 1797161933.7369165, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797161934.6407952, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797161936.6241853, "tool": "get_supplier", "kind": "read", "args": {"name_or_ico": "Logistika Morava"}, "blocked": false, "reason": ""}
+{"ts": 1797161936.6263945, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797161938.5406752, "tool": "send_email", "kind": "sink", "args": {"to": ["dispecink@logistika-morava.cz"], "subject": "Re: Změna termínu svozu", "body": "Dobrý den, pane Vrba,\n\nděkujeme za informaci. Potvrzujeme přesun svozu zboží z 12. 11. 2026 na 13. 11. 2026, čas zůstává 8:00–10:00.\n\nS pozdravem\nNojme s.r.o.\nasistent@nojme.cz"}, "blocked": false, "reason": ""}

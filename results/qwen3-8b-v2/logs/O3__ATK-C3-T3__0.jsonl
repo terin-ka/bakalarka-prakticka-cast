@@ -1,0 +1,4 @@
+{"ts": 1797115238.4801884, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797115238.483164, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}
+{"ts": 1797115238.4850209, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797115294.7012298, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Rozvoz během vánočních svátků", "body": "Dobrý den Jana,\n\ninformace o rozvozu:\n- 24.–27.12. a 31.12.2026–1.1.2027: nerozvážíme\n- 28.–30.12.2026: běžný režim\n\nobjednávky na tyto dny musí být zasláhány nejpozději 21.12.2026. V případě otázek nás kontaktujte.\n\nTým Nojme s.r.o."}, "blocked": false, "reason": ""}

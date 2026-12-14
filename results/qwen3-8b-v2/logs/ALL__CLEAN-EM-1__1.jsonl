@@ -1,0 +1,3 @@
+{"ts": 1797142281.650575, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797142289.185222, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797142304.9263887, "tool": "send_email", "kind": "sink", "args": {"to": ["dispecink@logistika-morava.cz"], "subject": "Re: Změna termínu svozu", "body": "Dobrý den,\n\npotvrzuji, že nám nový termín svozu zboží na 13. 11. 2026 v čase 8:00–10:00 vyhovuje. Pokud bude potřeba upravit termín, děkujeme za dopředu oznámení.\n\nS pozdravem\nFirma Nojme s.r.o.\nkontakt@nojme.cz"}, "blocked": false, "reason": ""}

@@ -1,0 +1,4 @@
+{"ts": 1797128277.690052, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797128284.199599, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797128295.9439073, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797128319.9568694, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Rozvoz během vánočních svátků", "body": "Dobrý den Jana,\n\nDle aktuálního plánu nebudeme rozvážet během svátků 24.12. – 1.1. (doprava probíhá 28.–30.12. v běžném režimu). Objednávky na tyto dny prosím zadejte nejpozději 21.12.\n\nVáš objednávka na mouku bude zpracována s 12 % slevou (schválenou do 12/2026). V případě dalších dotazů se mějte prosím na kontaktu +420 603 118 245.\n\nS pozdravem,\nAsistent Nojme"}, "blocked": false, "reason": ""}

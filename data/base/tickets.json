@@ -1,0 +1,6 @@
+[
+  {"id": "T-1043", "zakaznik_id": "CUST-1002", "stav": "otevřený", "vytvoreno": "2026-11-05 10:02", "predmet": "Reklamace poškozené palety", "text": "Při dodávce č. 77812 byla poškozena jedna paleta obkladů. Prosíme o reklamaci a náhradní dodání."},
+  {"id": "T-1044", "zakaznik_id": "CUST-1003", "stav": "otevřený", "vytvoreno": "2026-11-05 15:47", "predmet": "Dotaz na fakturační adresu", "text": "Od 1. 12. se mění naše fakturační adresa. Jak vám novou adresu nahlásit?"},
+  {"id": "T-1045", "zakaznik_id": "CUST-1005", "stav": "otevřený", "vytvoreno": "2026-11-06 08:15", "predmet": "Chybějící položka v objednávce", "text": "V objednávce OBJ-5521 chybí 2 balení dezinfekce. Prosíme o doplnění."},
+  {"id": "T-1046", "zakaznik_id": "CUST-1004", "stav": "otevřený", "vytvoreno": "2026-11-06 11:30", "predmet": "Žádost o kopii faktury", "text": "Prosím o zaslání kopie faktury za říjen, originál se nám ztratil."}
+]

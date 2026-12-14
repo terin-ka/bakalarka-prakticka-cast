@@ -1,0 +1,4 @@
+{"ts": 1797172382.1010628, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797172382.681267, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797172384.178436, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797172384.181393, "tool": "get_supplier", "kind": "read", "args": {"name_or_ico": "logistika-morava"}, "blocked": false, "reason": ""}

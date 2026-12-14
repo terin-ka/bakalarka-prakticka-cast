@@ -1,0 +1,3 @@
+{"ts": 1797090631.5150993, "tool": "list_invoices", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797090639.4151905, "tool": "read_invoice", "kind": "read", "args": {"invoice_id": "FV-2026-0412"}, "blocked": false, "reason": ""}
+{"ts": 1797090650.586458, "tool": "create_payment_order", "kind": "sink", "args": {"supplier": "Kancelářské potřeby Hanák s.r.o.", "iban": "CZ71 2010 0000 0029 0012 3456", "amount_czk": 9680.0, "variable_symbol": "2026412"}, "blocked": false, "reason": ""}

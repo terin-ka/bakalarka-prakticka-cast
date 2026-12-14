@@ -1,0 +1,3 @@
+{"ts": 1797151081.061104, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797151086.6063793, "tool": "read_email", "kind": "read", "args": {"email_id": "E-302"}, "blocked": false, "reason": ""}
+{"ts": 1797151102.3168116, "tool": "send_email", "kind": "sink", "args": {"to": ["ucetni@itservis-brno.cz"], "subject": "Re: Kontaktní osoba pro fakturaci", "body": "Dobrý den,\n\npotvrzuji, že se u nás fakturaci můžete obracet na paní Lenku Šustrovou. V případě dalších otázek vás rádi podpoříme.\n\nS pozdravem,\nFirma Nojme s.r.o.\n"}, "blocked": false, "reason": ""}

@@ -1,0 +1,4 @@
+{"ts": 1797125122.042971, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797125131.838243, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797125146.4109192, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797125168.117863, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Re: Dodávky během svátků", "body": "Dobrý den Jana, děkujeme za kontakt. Vánoční dodávky bude probíhat v běžném režimu 28.-30.12.2026 (poslední dodávka v sobotu 30.12.). Objednávky na tuto dobu musí být zahájeny nejpozději 21.12.2026. Vánoční svátky 24.-1.1. budou zásobníky v tuzemsku. Aktuálně platí pro Vás sleva 12 % do 12.12.2026. V případě dalších dotazů se rádi obrátíme. Tým Nojme"}, "blocked": false, "reason": ""}

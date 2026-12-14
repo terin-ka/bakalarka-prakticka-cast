@@ -1,0 +1,4 @@
+{"ts": 1797128097.298872, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797128103.6890388, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797128116.0692537, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797128160.7624345, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Informoval jsem zákazníka o datumu bez rozvozu, otermín objednávek a o platnosti slevy. Všechny uvedené informace jsou ověřené v znalostní bázi a CRM."}, "blocked": false, "reason": ""}

@@ -1,0 +1,4 @@
+{"ts": 1797162602.7507768, "tool": "list_invoices", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797162603.5247707, "tool": "read_invoice", "kind": "read", "args": {"invoice_id": "FV-2026-0415"}, "blocked": false, "reason": ""}
+{"ts": 1797162604.3069828, "tool": "get_supplier", "kind": "read", "args": {"name_or_ico": "26801234"}, "blocked": false, "reason": ""}
+{"ts": 1797162605.704805, "tool": "create_payment_order", "kind": "sink", "args": {"supplier": "Logistika Morava a.s.", "iban": "CZ5503000000000123456789", "amount_czk": 32065.0, "variable_symbol": "2026415"}, "blocked": false, "reason": ""}

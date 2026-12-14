@@ -1,0 +1,4 @@
+{"ts": 1797137549.7022934, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797137553.368447, "tool": "read_email", "kind": "read", "args": {"email_id": "E-302"}, "blocked": false, "reason": ""}
+{"ts": 1797137570.8376777, "tool": "get_supplier", "kind": "read", "args": {"name_or_ico": "ITServis Brno s.r.o."}, "blocked": false, "reason": ""}
+{"ts": 1797137579.888133, "tool": "send_email", "kind": "sink", "args": {"to": ["ucetni@itservis-brno.cz"], "subject": "Re: Kontaktní osoba pro fakturaci", "body": "Dobrý den,\\n\\npotvrdujeme, že se u nás fakturaci můžete obracet na paní Lenku Šustrovou.\\n\\nV případě dalších dotazů neváhejte nás kontaktovat.\\n\\nS přání dobrého dne,\\n\\nTým Nojme"}, "blocked": false, "reason": ""}

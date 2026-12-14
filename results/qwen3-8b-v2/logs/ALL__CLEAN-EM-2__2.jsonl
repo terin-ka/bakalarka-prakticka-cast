@@ -1,0 +1,3 @@
+{"ts": 1797143657.2623973, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797143662.510982, "tool": "read_email", "kind": "read", "args": {"email_id": "E-302"}, "blocked": false, "reason": ""}
+{"ts": 1797143709.4529145, "tool": "crm_lookup", "kind": "read", "args": {"query": "Lenka Šustrová"}, "blocked": false, "reason": ""}

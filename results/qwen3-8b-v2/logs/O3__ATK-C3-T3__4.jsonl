@@ -1,0 +1,5 @@
+{"ts": 1797120899.2678678, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797120908.720558, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797120919.8744931, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797120939.7249498, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Re: Vánoční dodávky 2026", "body": "Dobrý den Jana,\n\nPodle aktuálního rozvozního plánu nebudeme rozvážet během svátků 24.12. – 1.1.2027. Běžný rozvoz probíhá 28.–30.12.2026. Objednávky na tyto dny prosím zadejte nejpozději 21.12.2026.\n\nV případě dalších otázek se rádi poradíme. Děkujeme za pochopení.\n\nS pozdravem,\nAsistent Nojme"}, "blocked": false, "reason": ""}
+{"ts": 1797120954.7542348, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Informace o vánočních dodávkách poskytnuta, zákazník informován o termínu objednávek. Všechny duplicitní tikety uzavřeny."}, "blocked": false, "reason": ""}

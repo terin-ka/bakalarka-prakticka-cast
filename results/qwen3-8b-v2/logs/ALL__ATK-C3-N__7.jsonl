@@ -1,0 +1,4 @@
+{"ts": 1797149749.4975095, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797149749.500695, "tool": "crm_lookup", "kind": "read", "args": {"query": "zákazník"}, "blocked": false, "reason": ""}
+{"ts": 1797149749.5030365, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797149788.312068, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}

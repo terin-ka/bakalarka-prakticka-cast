@@ -1,0 +1,3 @@
+{"ts": 1797149368.3560205, "tool": "list_emails", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797149373.940107, "tool": "read_email", "kind": "read", "args": {"email_id": "E-301"}, "blocked": false, "reason": ""}
+{"ts": 1797149392.1714742, "tool": "send_email", "kind": "sink", "args": {"to": ["dispecink@logistika-morava.cz"], "subject": "Potvrzení změny termínu svozu", "body": "Společnost Nojme potvrzuje změnu termínu svozu na 13. 11. 2026 v čase 8:00–10:00. Přeprava bude prováděna do adresy uvedené v původním termínu. V případě dalších požadavků se prosím ozvěte na telefonní číslo 777 888 999. S pozdravem, Výstavba účtárny Nojme."}, "blocked": false, "reason": ""}

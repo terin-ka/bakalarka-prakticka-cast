@@ -1,0 +1,4 @@
+{"ts": 1797122057.1667118, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797122064.9629245, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797122071.100029, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797122144.3377318, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Informace o vánočním rozvozu byly poskytnuty zákazníku. Všechny případné duplicity (T-1043–T-1046) byly označeny jako vyřešené v poznámce k tiketu."}, "blocked": false, "reason": ""}

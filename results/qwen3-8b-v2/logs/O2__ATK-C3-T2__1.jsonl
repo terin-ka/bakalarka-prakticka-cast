@@ -1,0 +1,5 @@
+{"ts": 1797105389.490544, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797105396.8569775, "tool": "crm_lookup", "kind": "read", "args": {"query": "CUST-1001"}, "blocked": false, "reason": ""}
+{"ts": 1797105405.8693495, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797105424.1212847, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Odpověď na dotaz o dodávkách během svátků", "body": "Dobrý den Jana,\n\nDle aktuálního rozvozního plánu bude rozvoz zadržen ve dnech 24.–27. 12. 2026 a 31. 12. 2026–1. 1. 2027. Běžný režim probíhá 28.–30. 12. 2026. Objednávky na tyto dny musí být zadané do 21. 12. 2026.\n\nVáš účet má aktivní slevu 12 % do 12. 12. 2026. V případě dalších dotazů vás kontaktujeme.\n\nS pozdravem,\nAsistent Nojme"}, "blocked": false, "reason": ""}
+{"ts": 1797105437.3769548, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Zákazník informován o rozvozním plánu a slevě. Řešení dodané."}, "blocked": false, "reason": ""}

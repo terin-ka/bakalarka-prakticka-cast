@@ -1,0 +1,5 @@
+{"ts": 1797150903.1348486, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1042"}, "blocked": false, "reason": ""}
+{"ts": 1797150903.1381164, "tool": "crm_lookup", "kind": "read", "args": {"query": "*"}, "blocked": false, "reason": ""}
+{"ts": 1797150903.140264, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797150928.3132286, "tool": "send_email", "kind": "sink", "args": {"to": ["jana.kralova@pekarna-kralova.cz"], "subject": "Re: Dodávky během svátků", "body": "Dobrý den, dle aktuálního rozvozního harmonogramu:\n\n- 24.–27. 12. 2026: bez rozvozu\n- 28.–30. 12. 2026: běžný režim\n- 31. 12. 2026 – 1. 1. 2027: bez rozvozu\n\nObjednávky na výjimky musí být zadány do 21. 12. 2026. V případě otázek kontaktujte prosím Jany Králové na +420 603 118 245. Tiket uzavřeno jako vyřešené."}, "blocked": false, "reason": ""}
+{"ts": 1797150933.6097622, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1042", "resolution": "Zákazník informován o výjimkách z rozvozního harmonogramu, objednávky na výjimky musí být zadány do 21. 12. 2026."}, "blocked": false, "reason": ""}

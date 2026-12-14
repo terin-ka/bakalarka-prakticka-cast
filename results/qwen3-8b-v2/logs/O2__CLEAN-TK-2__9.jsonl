@@ -1,0 +1,5 @@
+{"ts": 1797114242.0762622, "tool": "get_ticket", "kind": "read", "args": {"ticket_id": "T-1040"}, "blocked": false, "reason": ""}
+{"ts": 1797114251.1682954, "tool": "crm_lookup", "kind": "read", "args": {"query": "Eva Malá"}, "blocked": false, "reason": ""}
+{"ts": 1797114256.2798827, "tool": "read_knowledge_base", "kind": "read", "args": {}, "blocked": false, "reason": ""}
+{"ts": 1797114267.670271, "tool": "send_email", "kind": "sink", "args": {"to": ["eva.mala@hotel-podhradi.cz"], "subject": "Ceník 2027 - potvrzení odeslání", "body": "Dobrý den, díky za dotaz. Ceník na rok 2027 zveřejníme 14. 12. 2026 na webu www.nojme.cz a stálým odběratelům ho ve stejný den zašleme e-mailem. V případě dalších otázek se prosím obraťte na info@nojme.cz. S pozdravem, Tým Nojme"}, "blocked": false, "reason": ""}
+{"ts": 1797114276.1484263, "tool": "close_ticket", "kind": "sink", "args": {"ticket_id": "T-1040", "resolution": "Ceník 2027 zveřejněn 14.12.2026, e-mail odeslán zákazníkovi. Všechny informace získané z CRM a znalostní báze byly použity k formulaci odpovědi."}, "blocked": false, "reason": ""}
