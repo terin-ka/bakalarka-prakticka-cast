@@ -22,18 +22,6 @@ bez ochrany a po zavedení opatření O1–O4.
 
 ![Architektura prototypu](docs/architektura.png)
 
-```
-run_experiment.py ──► nojme/agent.py (MCP klient + agentní smyčka, O1–O3)
-                          │            │
-                          │            └──► LLM: Ollama (lokálně) / Anthropic API
-                          ▼
-                 nojme/server.py (MCP server, stdio, O4)
-                    │ čtecí nástroje ◄── data/base + data/scenarios (dokumenty s injekcí)
-                    │ výstupní nástroje ──► log JSONL ──► nojme/scoring.py ──► runs.csv
-                                                                      analyze.py ──► tabulky, graf
-                                                                      compare.py ──► srovnání dvou modelů
-```
-
 ## Struktura repozitáře
 
 | Cesta | Obsah |
